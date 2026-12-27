@@ -1,191 +1,195 @@
-<p align="center"><img src="imagens/capa.png" alt="Órbita. Claude, Codex e Antigravity trabalhando juntos, na mesma janela. App para Windows, feito em Rust." width="100%"></p>
+<p align="center"><img src="imagens/capa.png" alt="Órbita. Claude, Codex and Antigravity working together, in a single window. Windows app, built in Rust." width="100%"></p>
+
+<p align="center"><b>Three AIs, one window, no survivors.</b></p>
 
 <p align="center">
-<a href="#o-que-ele-faz">O que ele faz</a> ·
-<a href="#uma-ia-manda-as-outras-executam">Equipe</a> ·
-<a href="#feito-para-proteger-as-suas-conversas">Proteção</a> ·
-<a href="#como-começar">Como começar</a> ·
-<a href="#google-colab-opcional">Colab</a> ·
-<a href="#perguntas-rápidas">Perguntas</a> ·
-<a href="#versões">Versões</a>
+<a href="#what-it-does">What it does</a> ·
+<a href="#one-ai-leads-the-others-execute">Team</a> ·
+<a href="#built-to-protect-your-conversations">Protection</a> ·
+<a href="#getting-started">Getting started</a> ·
+<a href="#google-colab-optional">Colab</a> ·
+<a href="#quick-questions">Questions</a> ·
+<a href="#versions">Versions</a>
 </p>
 
-<p align="center"><a href="https://github.com/Ascentw/orbita/releases/latest"><b>Baixar para Windows</b></a></p>
+<p align="center"><a href="https://github.com/Ascentw/orbita/releases/latest"><b>Download for Windows</b></a></p>
 
 > [!NOTE]
-> **Projeto encerrado.** A 1.0.2 é a última versão. Ela funciona e o código fica aqui para quem quiser usar, estudar ou continuar, mas não há suporte nem atualizações previstas. Quando o Claude Code, o Codex ou o Antigravity mudarem, alguma parte pode parar de funcionar.
+> **This project has ended.** 1.0.2 is the last version. It works, and the code stays here for anyone who wants to use it, study it or carry it on, but there is no support and no updates are planned. When Claude Code, Codex or Antigravity change, parts of it may stop working.
+>
+> **The app itself is in Portuguese**, and so are the screenshots, the guide and the developer notes. Button names below come with a translation.
 
-Você escolhe qual IA planeja, qual programa e qual revisa. Acompanha tudo lado a lado e troca quando quiser, sem explicar o projeto de novo.
+You choose which AI plans, which one codes and which one reviews. You follow everything side by side and switch whenever you want, without explaining the project all over again.
 
-<p align="center"><img src="imagens/grade.png" alt="Quatro sessões em paralelo: Claude Code, Codex e Antigravity na mesma tarefa, e outro projeto ao lado." width="100%"></p>
+<p align="center"><img src="imagens/grade.png" alt="Four sessions in parallel: Claude Code, Codex and Antigravity on the same task, and another project next to them." width="100%"></p>
 
-O Órbita usa o Claude Code, o Codex e o Antigravity que já estão no seu PC, com as suas contas e os seus planos. Ele não é mais uma IA: é a mesa onde as três trabalham juntas.
+Órbita uses the Claude Code, Codex and Antigravity already installed on your PC, with your own accounts and plans. It is not one more AI: it is the desk where the three of them work together.
 
-## O que ele faz
-
-<table>
-<tr>
-<td width="56%"><img src="imagens/onde.png" alt="Tela Onde parei, com as tarefas de todos os projetos e o que falta em uma delas." width="100%"></td>
-<td><h3>Abra e continue de onde parou</h3>As tarefas de todos os projetos em uma tela, com a IA responsável por cada uma. Quando falta algo, o botão leva direto até lá.</td>
-</tr>
-<tr>
-<td><img src="imagens/tarefa.png" alt="Tela do projeto com a tarefa Filtro por período e uma conversa de cada IA." width="100%"></td>
-<td><h3>Uma tarefa, três IAs</h3>As conversas do Claude, do Codex e do Antigravity ficam juntas na mesma tarefa. Um clique em <b>Retomar</b> volta para a conversa certa.</td>
-</tr>
-<tr>
-<td><img src="imagens/passar.png" alt="Cartão para passar o trabalho a outra IA, com objetivo, decisões, resultado, testes, pendências e próximo passo." width="420"></td>
-<td><h3>Troca de IA sem recomeçar</h3>Um cartão leva o objetivo, as decisões, os testes e o próximo passo. Você confere antes, e nada é enviado sozinho.</td>
-</tr>
-<tr>
-<td><img src="imagens/mudancas.png" alt="Painel Mudanças, com as linhas alteradas e um comentário em uma delas." width="390"></td>
-<td><h3>Veja o que mudou antes de aprovar</h3>O painel mostra cada linha que a IA alterou. Você comenta na linha, e o Órbita prepara o recado para ela corrigir.</td>
-</tr>
-<tr>
-<td><img src="imagens/pendencias.png" alt="Lista do que espera por você, com a pergunta que a IA fez e um botão para ir até ela." width="100%"></td>
-<td><h3>Você sabe quem está esperando</h3>A lista mostra qual IA chamou e o que ela perguntou. O botão <b>Ir</b> leva até a pergunta.</td>
-</tr>
-<tr>
-<td><img src="imagens/cotas.png" alt="Saldo de 5 horas e da semana das três contas." width="420"></td>
-<td><h3>As três cotas em um lugar</h3>Veja quanto resta em cada conta e quando renova. Se quiser, o Órbita avisa quando a cota deve ter voltado.</td>
-</tr>
-</table>
-
-**Também tem:**
-
-- Até seis terminais lado a lado, com até quatro por projeto
-- Escolha de quais IAs podem abrir cada projeto
-- Relatórios em HTML e Markdown abertos dentro do app
-- Medição de tokens por etapa no Claude e no Codex
-- Pausa automática depois de um número de tentativas
-- Avisos do Windows quando uma IA chama ou termina
-
-## Uma IA manda, as outras executam
-
-<p align="center"><img src="imagens/mandante.png" alt="Rodada com o Claude como mandante, o Codex editando e o Antigravity esperando a próxima mensagem, que você revisa antes de enviar." width="100%"></p>
-
-1. **Você escolhe** a IA que manda, uma ou duas que executam, e o objetivo.
-2. **A mandante divide o trabalho** e escreve o pedido para cada uma.
-3. **O Órbita leva a mensagem** e traz a resposta. Você confirma cada envio, ou deixa conversarem sozinhas até um limite.
-4. **A mandante confere** o resultado. A aprovação final é sua.
-
-- **Só uma edita por vez** na mesma pasta, e a mandante só lê.
-- **Permissão é sua.** O app não responde às perguntas de permissão das IAs. Ele avisa e espera.
-- **Na dúvida, para.** Se o app cair no meio, a rodada volta parada e nada é reenviado.
+## What it does
 
 <table>
 <tr>
-<td width="56%"><img src="imagens/copias.png" alt="Lista de cópias separadas, com o botão Ver e trazer." width="420"></td>
-<td><h3>Duas IAs editando ao mesmo tempo</h3>A segunda trabalha em uma cópia do projeto, separada pelo Git. Você vê o que entra antes de trazer. Se as duas mexeram no mesmo arquivo, o app avisa e não mistura.</td>
+<td width="56%"><img src="imagens/onde.png" alt="The Where I left off screen, with the tasks of every project and what is missing in one of them." width="100%"></td>
+<td><h3>Open it and pick up where you left off</h3>The tasks of every project on one screen, each with the AI in charge of it. When something is missing, the button takes you straight to it.</td>
 </tr>
 <tr>
-<td><img src="imagens/mapa.png" alt="Mapa da equipe com orquestrador, executor, revisor e a etapa de teste." width="100%"></td>
-<td><h3>Você monta a equipe</h3>Você define quem planeja, quem executa e quem revisa, com o modelo e o esforço de cada um. O Órbita pode sugerir uma equipe e mostra o motivo, mas só muda se você aceitar. Se o teste falhar, o trabalho volta para o executor.</td>
+<td><img src="imagens/tarefa.png" alt="Project screen with a task called Filter by period and one conversation from each AI." width="100%"></td>
+<td><h3>One task, three AIs</h3>The Claude, Codex and Antigravity conversations stay together under the same task. One click on <b>Retomar</b> (Resume) takes you back to the right one.</td>
+</tr>
+<tr>
+<td><img src="imagens/passar.png" alt="Card for handing the work to another AI, with goal, decisions, result, tests, open items and next step." width="420"></td>
+<td><h3>Switch AIs without starting over</h3>A card carries the goal, the decisions, the tests and the next step. You check it first, and nothing is sent on its own.</td>
+</tr>
+<tr>
+<td><img src="imagens/mudancas.png" alt="Changes panel, with the edited lines and a comment on one of them." width="390"></td>
+<td><h3>See what changed before you approve</h3>The panel shows every line the AI touched. You comment on a line, and Órbita prepares the message asking for the fix.</td>
+</tr>
+<tr>
+<td><img src="imagens/pendencias.png" alt="List of what is waiting for you, with the question the AI asked and a button to go to it." width="100%"></td>
+<td><h3>You know who is waiting</h3>The list shows which AI called you and what it asked. The <b>Ir</b> (Go) button takes you to the question.</td>
+</tr>
+<tr>
+<td><img src="imagens/cotas.png" alt="Remaining 5-hour and weekly quota for the three accounts." width="420"></td>
+<td><h3>All three quotas in one place</h3>See how much is left in each account and when it renews. If you want, Órbita lets you know when the quota should be back.</td>
 </tr>
 </table>
 
-## Feito para proteger as suas conversas
+**It also has:**
+
+- Up to six terminals side by side, up to four per project
+- A choice of which AIs may open each project
+- HTML and Markdown reports opened inside the app
+- Token counts per step for Claude and Codex
+- Automatic pause after a set number of attempts
+- Windows notifications when an AI calls you or finishes
+
+## One AI leads, the others execute
+
+<p align="center"><img src="imagens/mandante.png" alt="A round with Claude leading, Codex editing and Antigravity waiting for the next message, which you review before sending." width="100%"></p>
+
+1. **You choose** the AI that leads, one or two that execute, and the goal.
+2. **The lead splits the work** and writes the request for each one.
+3. **Órbita delivers the message** and brings back the answer. You confirm each one, or let them talk on their own up to a limit.
+4. **The lead checks** the result. The final approval is yours.
+
+- **Only one edits at a time** in the same folder, and the lead only reads.
+- **Permission is yours.** The app never answers the AIs' permission prompts. It lets you know and waits.
+- **When in doubt, it stops.** If the app crashes midway, the round comes back paused and nothing is sent again.
 
 <table>
 <tr>
-<td width="44%"><img src="imagens/backup.png" alt="Seção Backup das conversas, com a última cópia e os botões para fazer, conferir e restaurar em outra pasta."></td>
-<td><h3>Backup cifrado das três IAs</h3>Conversas do Claude, do Codex e do Antigravity em uma pasta sua, só quando você pede. O app confere a cópia e restaura sempre em outra pasta, nunca por cima do que existe.</td>
+<td width="56%"><img src="imagens/copias.png" alt="List of separate copies, with a button to view them and bring the changes in." width="420"></td>
+<td><h3>Two AIs editing at once</h3>The second one works on a copy of the project, kept apart by Git. You see what goes in before bringing it over. If both touched the same file, the app warns you and does not merge.</td>
+</tr>
+<tr>
+<td><img src="imagens/mapa.png" alt="Team map with orchestrator, executor, reviewer and the test step." width="100%"></td>
+<td><h3>You build the team</h3>You decide who plans, who executes and who reviews, with the model and effort of each one. Órbita can suggest a team and shows why, but nothing changes unless you accept. If the test fails, the work goes back to the executor.</td>
 </tr>
 </table>
 
-| Se acontecer isto | O Órbita faz isto |
+## Built to protect your conversations
+
+<table>
+<tr>
+<td width="44%"><img src="imagens/backup.png" alt="Conversation backup section, with the latest copy and buttons to create, check and restore it into another folder."></td>
+<td><h3>Encrypted backup for all three AIs</h3>Claude, Codex and Antigravity conversations in a folder of yours, only when you ask. The app checks the copy and always restores into another folder, never on top of what is already there.</td>
+</tr>
+</table>
+
+| If this happens | Órbita does this |
 |---|---|
-| Você abre uma conversa antiga, que não nasceu nele | Continua em uma cópia. A original fica como estava. No Antigravity, que não faz cópias, ela segue protegida |
-| Você fecha o app com uma IA trabalhando | Dá tempo para ela terminar de gravar |
-| Duas IAs querem editar a mesma pasta | Só uma edita. A outra pode trabalhar em uma cópia separada |
-| O app cai no meio de uma troca | Nada é reenviado. Você decide se continua |
-| O cadastro do Órbita estraga | Oferece a cópia de segurança, e só restaura se você confirmar |
-| O PC se perde | O backup foi feito para abrir em outro Windows, com o seu código de recuperação |
+| You open an old conversation that did not start in it | Continues in a copy. The original stays as it was. In Antigravity, which cannot make copies, it stays protected |
+| You close the app while an AI is working | Gives it time to finish saving |
+| Two AIs want to edit the same folder | Only one edits. The other can work on a separate copy |
+| The app crashes in the middle of an exchange | Nothing is sent again. You decide whether to continue |
+| Órbita's own records get corrupted | Offers the safety copy, and only restores it if you confirm |
+| The PC is lost | The backup was made to open on another Windows PC, with your recovery code |
 
-### O que fica no seu PC
+### What stays on your PC
 
-- **Os seus arquivos não passam por nenhum servidor do Órbita.** Ele não tem servidor e não abre porta na rede.
-- **As IAs continuam sendo as delas.** O que você escreve no Claude, no Codex e no Antigravity vai para cada empresa, como já ia sem o Órbita.
-- **O cadastro é protegido pelo Windows**, com a sua conta.
-- **Memória sem mistura.** Com o ai-memory ligado, uma sessão nova não recebe sozinha o recado deixado para outra.
+- **Your files never go through an Órbita server.** It has no server and opens no network port.
+- **The AIs are still their own.** What you type into Claude, Codex and Antigravity goes to each company, just as it did without Órbita.
+- **Its records are protected by Windows**, under your account.
+- **No mixed-up memory.** With ai-memory on, a new session does not automatically receive a note left for another one.
 
-## Como começar
+## Getting started
 
-**Você precisa de:** Windows de 64 bits com o WebView2, que já vem no Windows 11, e pelo menos uma das três IAs instalada e com login: [Claude Code](https://code.claude.com/docs), [Codex](https://developers.openai.com/codex) ou Antigravity. Para ver mudanças e usar cópias separadas, o projeto precisa ter Git.
+**You need:** 64-bit Windows with WebView2, which comes with Windows 11, and at least one of the three AIs installed and signed in: [Claude Code](https://code.claude.com/docs), [Codex](https://developers.openai.com/codex) or Antigravity. To see changes and use separate copies, the project must use Git.
 
-1. Baixe o arquivo `.zip` em [Releases](https://github.com/Ascentw/orbita/releases/latest), extraia a pasta e abra o `Orbita.exe`. Ele não precisa de instalação. O Windows pode avisar que o app é desconhecido, porque ele não tem assinatura digital.
-2. Clique em **Adicionar projeto** e escolha a pasta.
-3. Em **IAs permitidas**, diga quem pode trabalhar nela. Antes disso, nenhuma sessão abre.
-4. Escolha uma IA e comece em **Revisão**, em que ela só lê. Passe para **Edição** quando quiser que ela altere arquivos.
-5. Em **Configurações**, ligue o **Backup das conversas** e guarde o código de recuperação fora do PC.
+1. Download the `.zip` file from [Releases](https://github.com/Ascentw/orbita/releases/latest), extract the folder and open `Orbita.exe`. There is nothing to install. Windows may warn you that the app is unknown, because it is not digitally signed.
+2. Click **Adicionar projeto** (Add project) and choose the folder.
+3. Under **IAs permitidas** (Allowed AIs), say who may work in it. Until you do, no session opens.
+4. Choose an AI and start in **Revisão** (Review), where it only reads. Switch to **Edição** (Edit) when you want it to change files.
+5. In **Configurações** (Settings), turn on **Backup das conversas** (Conversation backup) and keep the recovery code somewhere outside the PC.
 
-**Já usa uma versão anterior?** Feche a antiga e abra a nova. Os projetos, os atalhos e os nomes aparecem sozinhos. O cadastro antigo não é alterado, então dá para voltar.
+**Coming from an earlier version?** Close the old one and open the new one. Projects, shortcuts and names show up on their own. The old records are not changed, so you can go back.
 
-O [guia completo](LEIA-ME.txt) explica cada tela e os limites de cada uma.
+The [full guide](LEIA-ME.txt), in Portuguese, explains every screen and its limits.
 
-## Google Colab, opcional
+## Google Colab, optional
 
-Para quando a cota acaba ou para usar um modelo aberto. O Codex continua no seu PC, com os seus arquivos, e só o modelo roda em uma placa alugada do Google.
+For when the quota runs out, or to use an open model. Codex stays on your PC, with your files, and only the model runs on a GPU rented from Google.
 
-<p align="center"><img src="imagens/colab.png" alt="Seu computador ligado ao Google Colab, com placa e modelo à sua escolha. Medido na placa L4 com o gpt-oss-20b: projeto de exemplo corrigido e testado em 57 segundos, 78 tokens por segundo, 0% da cota da OpenAI e 0,27 crédito do Colab na rodada inteira." width="100%"></p>
+<p align="center"><img src="imagens/colab.png" alt="Your computer linked to Google Colab, with the GPU and model of your choice. Measured on an L4 with gpt-oss-20b: sample project fixed and tested in 57 seconds, 78 tokens per second, 0% of the OpenAI quota and 0.27 Colab credits for the whole run." width="100%"></p>
 
-| Placa | Memória | Modelo | 100 créditos | Resultado até agora |
+| GPU | Memory | Model | 100 credits | Result so far |
 |---|---|---|---|---|
-| **L4** | 24 GB | **gpt‑oss‑20b** | ~36 h | **78 tokens por segundo, programando com o Codex** |
-| L4 | 24 GB | Qwen3.8‑27B | ~36 h | 12 tokens por segundo. Corrigiu o mesmo projeto com o Codex em 3 minutos |
-| A100 | 80 GB | gpt‑oss‑120b | ~8 h | Abriu e respondeu no Colab. Falta testar com o Codex |
-| G4 | 96 GB | gpt‑oss‑120b | ~8 h | 226 tokens por segundo no Colab. Falta testar com o Codex |
+| **L4** | 24 GB | **gpt‑oss‑20b** | ~36 h | **78 tokens per second, coding with Codex** |
+| L4 | 24 GB | Qwen3.8‑27B | ~36 h | 12 tokens per second. Fixed the same project with Codex in 3 minutes |
+| A100 | 80 GB | gpt‑oss‑120b | ~8 h | Loaded and answered on Colab. Not tested with Codex yet |
+| G4 | 96 GB | gpt‑oss‑120b | ~8 h | 226 tokens per second on Colab. Not tested with Codex yet |
 
-- **Mostra o custo antes** e só liga com o seu clique. A placa é devolvida sozinha no fim.
-- **Depende de vaga.** As placas maiores nem sempre estão livres. O app pode insistir por uma hora sem gastar nada.
+- **Shows the cost first** and only starts when you click. The GPU is released on its own at the end.
+- **Depends on availability.** The larger GPUs are not always free. The app can keep trying for an hour without spending anything.
 
-> **Onde está hoje:** o login, o saldo e o preço foram conferidos no app com uma conta real. As medidas da tabela são de antes, por um roteiro separado. A primeira placa ligada pelo próprio app ainda está por fazer.
+> **Where it stands:** sign-in, balance and price were checked in the app with a real account. The measurements in the table came earlier, from a separate script. The first GPU started by the app itself is still to be done.
 
-## Perguntas rápidas
+## Quick questions
 
-<details><summary><b>Ele gasta mais cota?</b></summary><br>Abrir projetos, organizar conversas e ver mudanças não gasta. Cada mensagem que vai para uma IA gasta, como no terminal. Em uma rodada com mandante são várias mensagens, por isso existe o limite de envios.</details>
+<details><summary><b>Does it use more quota?</b></summary><br>Opening projects, organizing conversations and viewing changes costs nothing. Every message sent to an AI counts, just like in the terminal. A round with a lead takes several messages, which is why there is a limit.</details>
 
-<details><summary><b>Preciso das três IAs?</b></summary><br>Não. Funciona com uma só. Com duas ou três você ganha a troca, a revisão cruzada e a rodada com mandante.</details>
+<details><summary><b>Do I need all three AIs?</b></summary><br>No. It works with just one. With two or three you get switching, cross-review and rounds with a lead.</details>
 
-<details><summary><b>Ele aprova alguma coisa por mim?</b></summary><br>Não. Confiança na pasta, permissões e login são respondidos por você, no terminal da própria IA.</details>
+<details><summary><b>Does it approve anything for me?</b></summary><br>No. Folder trust, permissions and sign-in are answered by you, in each AI's own terminal.</details>
 
-<details><summary><b>E as conversas que eu já tenho?</b></summary><br>As conversas do Claude entram por <b>Importar</b>, só como atalho, e as do Codex abrem pela lista dele. Todas ficam onde estão, e as antigas só continuam em cópia.</details>
+<details><summary><b>What about the conversations I already have?</b></summary><br>Claude conversations come in through <b>Importar</b> (Import), only as shortcuts, and Codex ones open from its own list. They all stay where they are, and old ones only continue in a copy.</details>
 
-<details><summary><b>Perdi o código de recuperação do backup. E agora?</b></summary><br>No mesmo Windows, o backup ainda abre. Em outro PC, sem o código, não abre. Por isso ele deve ficar guardado fora do computador.</details>
+<details><summary><b>I lost the backup recovery code. Now what?</b></summary><br>On the same Windows, the backup still opens. On another PC, without the code, it does not. That is why the code should be kept outside the computer.</details>
 
-<details><summary><b>Funciona no Mac ou no Linux?</b></summary><br>Não. Ele foi feito para Windows.</details>
+<details><summary><b>Does it run on Mac or Linux?</b></summary><br>No. It was made for Windows.</details>
 
-## Versões
+## Versions
 
-Da 0.1 à 1.0 em quatro dias, entre 20 e 23 de dezembro de 2026.
+From 0.1 to 1.0 in four days, between December 20 and 23, 2026.
 
-| Versão | O que trouxe |
+| Version | What it brought |
 | --- | --- |
-| **1.0.2** | O limite do Claude volta a ser lido quando a página `/usage` é comprida |
-| **1.0.1** | A rodada cabe em uma linha e se abre quando a vez é sua. O botão diz para qual IA a mensagem vai |
-| **1.0** | Uma IA manda e as outras executam, edição ao mesmo tempo, backup cifrado, conversas antigas protegidas e Colab no app |
-| **0.9** | Onde parei, tarefa única, Mudanças, cópia de conversa, pendências e avisos |
-| **0.8** | Equipe, repasse e cotas das três contas |
+| **1.0.2** | Claude's limit is read again when the `/usage` page is long |
+| **1.0.1** | A round fits on one line and opens up when it is your turn. The button says which AI the message goes to |
+| **1.0** | One AI leads and the others execute, simultaneous editing, encrypted backup, protected old conversations and Colab in the app |
+| **0.9** | Where I left off, single task, Changes, conversation copy, pending items and notifications |
+| **0.8** | Team, handoff and quotas for the three accounts |
 
-### Como a 1.0 foi testada
+### How 1.0 was tested
 
-- 314 testes no núcleo e 29 roteiros de tela.
-- 22 ensaios no app aberto, com queda no meio, edição ao mesmo tempo e volta para a versão anterior.
-- 2 horas e meia seguidas abrindo e fechando sessões, 728 vezes, sem crescer na memória nem deixar processo sobrando.
-- Um backup de 9 GB restaurado em outra pasta e comparado arquivo por arquivo.
-- Rodadas completas com o Claude e o Antigravity de verdade, e um pedido executado pelo Codex.
+- 314 core tests and 29 screen scripts.
+- 22 rehearsals in the running app, including a crash midway, simultaneous editing and going back to the previous version.
+- Two and a half hours straight of opening and closing sessions, 728 times, with no memory growth and no leftover processes.
+- A 9 GB backup restored into another folder and compared file by file.
+- Full rounds with the real Claude and Antigravity, and one request executed by Codex.
 
-**Ainda por provar:** um dia inteiro de uso real, a placa do Colab ligada pelo app, uma IA real escrevendo em uma cópia separada e o backup aberto em outro PC.
+**Still unproven:** a full day of real use, a Colab GPU started by the app, a real AI writing in a separate copy, and the backup opened on another PC.
 
-## Para quem vai mexer no código
+## If you want to touch the code
 
-O núcleo é em Rust e a tela é em JavaScript puro, sem framework, tudo dentro de um executável de 6 MB. O [DESENVOLVIMENTO.md](DESENVOLVIMENTO.md) explica como compilar, testar e onde fica cada parte.
+The core is in Rust and the interface is plain JavaScript, with no framework, all inside a 6 MB executable. [DESENVOLVIMENTO.md](DESENVOLVIMENTO.md), in Portuguese, explains how to build it, how to test it and where each part lives.
 
-## Licença
+## License
 
-O código é aberto, na [licença MIT](LICENSE). Os componentes de outras pessoas mantêm as licenças delas, na pasta [Licencas](Licencas).
+The code is open, under the [MIT license](LICENSE). Third-party components keep their own licenses, in the [Licencas](Licencas) folder.
 
-Projeto independente, sem ligação com a Anthropic, a OpenAI ou o Google. Claude, Codex, Antigravity e Colab são marcas dos seus donos.
+Independent project, not affiliated with Anthropic, OpenAI or Google. Claude, Codex, Antigravity and Colab are trademarks of their owners.
 
 ---
 
-<sub>As telas usam projetos e dados inventados. As medidas da L4 são de 22/12/2026, por um roteiro fora do app. As da A100 e da G4 são do início de dezembro, em um caderno do Colab. A referência de interação foi o Alethe.</sub>
+<sub>The screenshots use made-up projects and data. The L4 measurements are from December 22, 2026, taken with a script outside the app. The A100 and G4 ones are from early December, in a Colab notebook. The interaction reference was Alethe.</sub>
