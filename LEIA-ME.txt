@@ -1,0 +1,631 @@
+ÓRBITA  •  1.0.2  •  Windows x64
+
+EDIÇÃO DIÁRIA E BETA
+
+Orbita.exe usa %USERPROFILE%\AppData\Local\OrbitaDesktop. OrbitaBeta.exe
+usa OrbitaBeta no mesmo diretório e começa com cadastro vazio. Cada edição
+guarda suas preferências e permissões. Os projetos, as contas e o histórico
+das CLIs podem ser compartilhados. Confira o título antes de trabalhar.
+
+Se a diária estiver aberta, use a Beta em Revisão. Para editar pela Beta,
+feche a diária, mesmo que os projetos sejam diferentes. Para reabrir a
+diária, encerre todas as sessões de edição da Beta. A trava vale na mesma
+sessão do Windows. Ela não controla programas externos ou mudanças de
+permissão dentro de uma CLI. Veja também BETA.txt no pacote Beta.
+
+PRIMEIRO TESTE DA EDIÇÃO DIÁRIA
+
+1. Termine o trabalho nos terminais e feche a versão antiga. Abra Orbita.exe
+   da pasta nova. Guarde a instalação anterior em separado.
+2. Em Privacidade, o bloqueio de telemetria do Codex começa ligado.
+   A migração mantém sua escolha anterior. Se desejar bloquear também
+   no Claude Code, ligue o controle dele. Verifique o treinamento em cada conta.
+3. Adicione a pasta Exemplos deste pacote. No alto, clique em Painel e
+   escolha Painel.html. Clique em Tarefas e depois em Resumo. Use o botão +
+   no painel para abrir Relatorio.md na segunda aba. Nenhuma IA é necessária.
+4. Para conversar, escolha uma IA no projeto. Confira na própria CLI o
+   modelo, as permissões e a conta antes de enviar qualquer pedido.
+
+ATUALIZAÇÃO DA EDIÇÃO DIÁRIA
+
+A 1.0 usa o mesmo cadastro v10 da RC2 à RC4, nos dois sentidos. Sem
+cadastro v10, ela procura o v9 da RC1, depois o v8 da 0.8 e os anteriores.
+Preserva os originais e grava projetos-v10.dat e a cópia projetos-v10.bak,
+protegidos pelo Windows na mesma pasta.
+Se o principal faltar ou estiver danificado, o Órbita pede confirmação
+para restaurar a cópia válida da mesma versão. Se a cópia também falhar,
+a abertura para. Cancelar mantém os arquivos como estão. A cópia pode estar
+defasada após uma falha. Ela depende do mesmo perfil do Windows e não
+recupera arquivos do projeto, rascunhos, conversas das CLIs ou terminais.
+
+Para voltar à RC1, feche a 1.0 e abra a instalação da RC1 com seu cadastro
+v9. A 0.8 usa o v8 e não aplica a trava de IAs. Os cadastros não sincronizam
+alterações. Não renomeie o v10 para v9. A RC1 pode descartar os limites e
+os resultados vistos no terminal. Os arquivos dos projetos continuam
+compartilhados. As candidatas da 0.9 também compartilham as permissões de
+IAs e o histórico de trocas.
+
+NOVIDADES DA VERSÃO 1.0
+
+• Conversas que não nasceram no Órbita ficam protegidas. Veja Uma tarefa,
+  várias IAs.
+• Fechar uma sessão dá alguns segundos para a IA terminar de gravar. Até lá,
+  a conversa ainda conta como aberta.
+• Backup das conversas, Uma IA manda e as outras executam, Duas IAs editando
+  e Modelo no Colab têm seções próprias abaixo.
+
+NOVIDADES DA VERSÃO 0.9
+
+• No menu do projeto, abra IAs permitidas antes de iniciar uma sessão.
+  A trava vale para abertura e inserção de rascunhos pelo Órbita.
+  A pasta continua acessível a outros programas e sessões em andamento.
+  Enquanto falta essa escolha, o cartão da IA mostra Falta liberar.
+• Links que a IA põe no terminal abrem no navegador padrão. Antes, o
+  Órbita mostra o endereço inteiro e pergunta. Só aceita http e https.
+• Quando a pasta herda a memória de outra acima, a tela avisa e diz o
+  que fazer. A pasta Exemplos do pacote tem memória própria.
+• Em Configurações, o sino do Claude é opcional e começa desligado.
+  O silêncio do terminal não indica que a tarefa terminou.
+• Em Passar, use Próximo passo para a nova instrução. O restante do
+  cartão serve de referência. Confira o texto e o destino. Use Voltar
+  para ver o terminal sem perder o rascunho. Uma letra pode acionar
+  um atalho de confirmação mesmo sem Enter. Só marque a caixa se o
+  campo de mensagem estiver vazio e não houver pedido de permissão.
+• Em Trocas medidas, avaliar o avanço é opcional. O tempo cobre apenas
+  o preparo até a inserção. Compare dez pares avaliados, cada um com
+  uma troca no Órbita e outra nas CLIs na mesma direção.
+• Os resultados dos testes são declarações suas. Ao salvar o veredito,
+  o app compara nas consultas futuras nomes, tamanhos e datas com a
+  referência daquele momento. Algumas pastas ficam de fora e o conteúdo
+  dos arquivos não é verificado. Se algo mudou, a lista de arquivos
+  recentes indica até cinco nomes relativos.
+  São pistas. Exclusões e arquivos com datas antigas podem ficar de fora.
+  O relatório guarda a impressão, sem os nomes dos arquivos.
+• Após encerrar a tarefa, você pode registrar o uso da entrega como
+  Aproveitado, Em parte ou Descartado. Essa escolha pode mudar e não
+  altera o veredito.
+• Avisos do Windows começam desligados. Ative em Configurações se quiser.
+  A IA e o evento podem aparecer em tela compartilhada. O aviso omite o
+  projeto e a conversa. O Windows pode ocultá-lo, inclusive com o modo
+  Não incomodar. A barra de tarefas pode sinalizar à parte.
+• O lembrete de cota usa o horário informado pela CLI enquanto o Órbita
+  está aberto. Não consulta o saldo automaticamente. Confira em Cotas.
+
+NOVIDADES DA VERSÃO 0.8
+
+• O mapa e a equipe favorita passam a pedir Opus 5.6 no Claude Code onde
+  usavam Opus 5.5. O esforço fica igual. Uma tentativa já vinculada mantém
+  o modelo anterior até o registro. O histórico conserva o modelo solicitado.
+  O catálogo do AGY é independente. Sessões com o padrão da CLI seguem
+  esse padrão. Confira o modelo real no terminal.
+• Se o terminal fechar durante uma etapa assistida, procure Recuperar etapa
+  no projeto ou no mapa. Se já concluiu, use Registrar resultado. Caso
+  contrário, Marcar interrupção mantém a etapa e o consumo fica desconhecido.
+  Quando disponível, o histórico nativo do Claude ou Codex abre em revisão.
+  A escolha da conversa é manual. Confira a pasta. A memória integrada
+  pode agir na abertura. O Órbita não reenvia o pedido.
+• Em paralelo, confira o destaque verde e o número da sessão no topo antes
+  de digitar. O bloqueio de edição vale para sessões abertas pelo Órbita.
+  Não impede alterações de outros aplicativos ou mudanças de permissão na CLI.
+• Em Passar, o Cartão guiado reúne objetivo, resultado, testes e próximo
+  passo. Use só os campos úteis. Confira a prévia e a sessão de destino.
+  A inserção não envia Enter. Confirme que a CLI aguarda texto livre.
+• Na passagem seguinte, o cartão da tarefa volta preenchido. Confira
+  Resultado e Testes. Ele fica na memória e some ao fechar o Órbita.
+• Se a sessão já recebeu o cartão, use Mandar só o que mudou. O Órbita vê
+  o que inseriu, mas só você sabe se foi enviado. Na dúvida, mande o cartão
+  inteiro.
+
+VER O QUE A IA MUDOU
+
+Mudanças, no alto, compara a pasta com a última versão salva no Git.
+• Clique no número de uma linha, ou use as setas e Enter, e escreva o que
+  ajustar. Preparar rascunho junta os comentários para a sessão escolhida.
+  Você confere e envia. Nada vai sozinho.
+• Depois de inserido, o comentário fica marcado. Atualize com a seta em
+  círculo. Se a linha mudou, o Órbita pede para conferir se resolveu.
+• Em Passar, com o Cartão guiado aberto, Arquivos mudados inclui a lista
+  em Resultado. Só os nomes, sem o conteúdo.
+• É só leitura e não aprova nada. Arquivos com nome de segredo aparecem
+  sem o conteúdo. Pasta sem Git não tem versão para comparar.
+• Os comentários ficam na memória e somem ao fechar o Órbita.
+
+A tarefa mostra no máximo uma próxima ação, com o motivo. Sem um sinal
+visto pelo Órbita ou informado por você, não aparece nenhuma.
+
+ONDE PAREI
+
+Com pelo menos uma tarefa criada, Onde parei abre junto com o Órbita e mostra
+as tarefas de todos os projetos: quem responde por cada uma, a última
+atividade, quantas sessões estão abertas e a próxima ação, se houver.
+Volte a ela pela lateral ou com Alt + H. Os terminais seguem rodando.
+Na lateral, cada tarefa mostra as suas conversas. Clicar numa fechada
+retoma a conversa em revisão, ou oferece uma cópia se ela for antiga.
+
+UMA TAREFA, VÁRIAS IAS
+
+Na tela do projeto, Criar tarefa dá um nome ao trabalho e reúne conversas
+das três IAs. Marque Incluir a nova sessão para ela entrar na lista.
+Retomar abre a mesma conversa na própria CLI, em revisão, sem reenviar nada.
+Abrir cópia começa uma conversa nova com o contexto daquela, e a original
+fica como está. A cópia entra na tarefa como outra linha. Quando a conversa
+não nasceu no Órbita, ela está protegida e só abre como cópia. O Antigravity
+não tem comando de cópia, então uma conversa antiga dele fica fechada: abra
+uma nova sessão e use Passar. O Órbita não envia nada ao abrir.
+Se a original mudar com a cópia aberta, a cópia é encerrada e o app avisa.
+A opção Proteger conversas originais, em Configurações, vem ligada. Desligar
+pede confirmação e volta a oferecer a original. O limite: dentro do terminal
+ainda dá para usar /resume da própria CLI, e o Órbita não controla isso.
+Uma conversa é a responsável. Ao Passar para outra IA, ela pode assumir
+quando o texto for inserido. Você também troca em Abrir tarefa.
+Concluir tira só a lista do Órbita. As conversas continuam em cada CLI.
+“Sem número” indica que a CLI não disse qual conversa era. No Codex,
+Histórico permite escolher uma conversa em revisão. No Antigravity,
+abra uma nova.
+
+BACKUP DAS CONVERSAS
+
+Em Configurações, Fazer backup agora copia as conversas do Claude Code, do
+Codex e do Antigravity e os arquivos do Órbita para a pasta que você escolher,
+de preferência em outro disco. Nada é automático e nada sai do computador.
+A cópia é cifrada. Neste Windows ela abre sozinha. Depois de formatar, ou em
+outro PC, só abre com o código de recuperação, que aparece uma única vez.
+Guarde o código fora deste PC. Sem ele, ninguém recupera esse backup.
+Entram também os títulos e as notas que o Claude guarda por projeto.
+Ficam de fora logins, chaves, configurações e projetos.
+Conferir reabre tudo e diz o que falhou. Restaurar em outra pasta nunca mexe
+nas originais. Devolver ao lugar é manual, com as CLIs fechadas.
+Cada backup guarda só o que mudou. Os antigos não são apagados sozinhos.
+
+UMA IA MANDA, AS OUTRAS EXECUTAM
+
+Escolha a mandante, uma ou duas executoras e o objetivo. A mandante divide o
+trabalho e confere. O Órbita leva as mensagens entre os terminais, e a
+aprovação final é sua.
+• No começo você confirma cada envio, com a mensagem pronta para revisar. Se
+  quiser, deixe conversar até um número de envios. Cada mensagem gasta cota.
+• A rodada fica em uma linha no alto enquanto as IAs trabalham. Ela abre com
+  Aguardando você quando precisa da sua resposta.
+• A mandante só lê. Uma executora altera arquivos quando o pedido é de
+  edição, uma de cada vez na mesma pasta.
+• O app não escreve num terminal em que você está digitando nem num pedido
+  de permissão. A permissão da CLI continua sendo sua. Na primeira vez em uma
+  pasta, a CLI pergunta se você confia nela. O Claude em Edição também pede
+  antes de criar um arquivo. A rodada avisa e espera sua resposta.
+• Com as quatro sessões do projeto ocupadas, encerre uma antes de começar.
+• Se algo sair do combinado, a rodada para e explica. Depois de uma queda, ela
+  volta parada, nada é reenviado e cada envio pede confirmação de novo.
+• As mensagens não ficam gravadas no Órbita. Estão nas conversas das CLIs.
+
+DUAS IAS EDITANDO
+
+Para duas IAs editarem ao mesmo tempo, a segunda trabalha numa cópia separada
+do projeto, feita pelo Git. Uma não vê os arquivos da outra.
+• O projeto precisa ter Git e uma versão salva. Até três cópias por projeto.
+• Arquivos fora do Git e mudanças ainda não salvas não vão para a cópia. A
+  prévia diz o que fica de fora antes de criar.
+• Trazer mudanças mostra o que entra. Se o mesmo arquivo mudou nos dois
+  lugares, nada é trazido e o app diz qual foi.
+• Trazer exige que ninguém esteja editando a pasta do projeto. Encerre a
+  edição dela primeiro.
+• O que entra chega como mudança não salva. Você revisa e grava no Git.
+• Retirar a cópia avisa o que ainda não foi trazido.
+
+MODELO NO COLAB
+
+Abre o Codex no seu PC com um modelo aberto rodando numa placa do Google Colab.
+• Usa os créditos do Colab, na sua conta. O custo aparece antes, e nada liga
+  sem o seu clique. Se o preço mudar, o app pergunta de novo.
+• O que o modelo ler do projeto vai para uma máquina do Google.
+• A placa é devolvida no fim do tempo, quando você manda ou se o Órbita cair.
+  Se a devolução não for confirmada, o app avisa e diz onde encerrar.
+• O login é seu, no navegador, e fica no cofre do Windows. Se abrir na janela
+  errada, use Copiar link.
+• As placas dependem de vaga. Sem vaga, nada é cobrado.
+
+O QUE ESPERA POR VOCÊ
+
+Com duas ou mais sessões, Pendências fica no rodapé. Mostra quem chamou,
+falhou ou terminou, e a pergunta que a CLI fez. Ir leva até aquela linha.
+“Visto, sem resposta sua” some quando você digita naquele terminal.
+
+MUDAR DE IA E ARQUIVAR ATALHOS
+
+Na lista Conversas do Claude, clique em ⋯ ao lado do chat e escolha
+Continuar com outra IA. Confira o pedido e a resposta recentes. São trechos
+curtos, sujeitos a cortes. O filtro de dados sensíveis é parcial. Inclua o
+próximo passo e remova tudo que não deveria chegar a outro provedor.
+
+Consultar cotas nessa tela verifica Codex e AGY. Abrir com rascunho inicia
+uma sessão de revisão na pasta do projeto, com o modelo padrão da CLI.
+Sem família definida, o saldo do AGY é desconhecido. Confira na CLI.
+Em Conferir, verifique o terminal antes de marcar a caixa e inserir.
+Outra opção é Sugerir equipe sem Claude. Ela abre o planejamento com
+Claude Code desmarcado e permite ajustar modelos, esforço e papéis.
+O histórico completo continua no Claude. O mapa por si só não transfere
+o contexto. Uma nova sessão pode acionar os hooks configurados na CLI,
+inclusive memória compartilhada, antes da primeira mensagem.
+Com ai-memory, uma sessão nova pode receber o trabalho de outra tarefa da
+mesma pasta, mesmo de outra IA. O Órbita pede ao Claude e ao Codex que não
+deixem repasse ao fechar. A gravação continua. Uma conversa ainda aberta ou
+interrompida pode aparecer como recuperação. Para voltar ao repasse, crie a
+variável AI_MEMORY_AUTO_HANDOFF com valor on no Windows e reabra o Órbita.
+Uma subpasta herda o marcador da pasta acima se estiver na sua pasta de
+usuário, ou no mesmo Git quando fica fora dela, como em D:.
+Confira onde a captura vale antes de abrir um projeto sensível.
+
+Arquivar no Órbita oculta um atalho até você restaurá-lo. Para vários,
+use ⋯ ao lado de Claude Code e Arquivar conversas btw. A lista considera
+os títulos originais iniciados por “btw:” ou “/btw:”. Confira a seleção.
+Mostrar arquivadas → ⋯ → Desarquivar no Órbita desfaz o arquivo local.
+Atualizar do Claude mantém a organização. O arquivo do próprio Claude é
+independente e precisa ser desfeito lá. Sessões ativas seguem visíveis.
+
+EQUIPE ASSISTIDA
+
+1. No projeto, abra Equipe e clique em Sugerir equipe. Escreva a tarefa.
+   A sugestão usa palavras-chave locais. Corrija o tipo de tarefa se quiser.
+   Desmarque as IAs que deseja excluir da sugestão. Essa seleção vale para
+   o planejamento atual. As demais sessões do projeto continuam independentes.
+2. Use Consultar cotas e consulte as contas que pretende usar. Volte para
+   a sugestão. O mapa usa as leituras válidas dos últimos 15 minutos. Uma
+   opção esgotada fica de fora. Se faltar uma leitura, confira o saldo antes
+   de enviar. A sugestão automática usa a família Gemini na conta do AGY.
+3. Clique em Ver sugestão. Ajuste papéis em Etapas e clique nos cartões para
+   mudar modelo, IA ou esforço. Reveja a equipe. Iniciar tarefa substitui
+   o avanço anterior do mapa, salva as escolhas e começa o relatório.
+   Nada é enviado nesse momento. Só uma tarefa assistida por projeto.
+4. Use Abrir etapa ou Vincular sessão. Confira o rascunho do primeiro papel.
+   O texto original fica em memória e não é salvo no relatório. Depois de
+   conferir o trabalho, volte a Equipe e clique em Registrar resultado.
+   Nas sessões novas do mapa, Medir tokens automaticamente vem ligado.
+   Espere a resposta terminar. A leitura ocorre ao abrir Registrar resultado.
+   Atualizar repete a leitura. Corrigir o número muda a origem para Manual.
+   Sem leitura, pode deixar em branco. Cota da conta não mede uma tarefa.
+   Travou registra a tentativa e permite mudar a configuração da mesma etapa.
+5. Clique em Concluir etapa. Para levar contexto a outra IA, use Passar.
+   Revise sempre o conteúdo e o destino. Nada é encaminhado automaticamente.
+   Etapas e o teste final ficam fixos durante a tarefa assistida.
+6. Em Registrar teste, informe os resultados reais. Pedir ajuste volta ao
+   executor. Aprovar exige pelo menos um sucesso, zero falhas e confirmação.
+   O Órbita não executa os testes nem valida a veracidade das contagens.
+   Se um resumo de teste apareceu num terminal do projeto, ele é oferecido
+   em Visto no terminal. Confira se é desta rodada antes de escolher.
+   No teto de tentativas, o app para e pergunta. Você libera mais 2 ou
+   encerra. Repetir etapa com cota baixa ou desconhecida pede confirmação.
+   Encerrar sem aprovar mantém o registro e deixa os terminais abertos.
+7. Em Equipe, abra Relatório. Ficam as 30 últimas tarefas assistidas por
+   projeto. Os tempos incluem espera. Os tokens indicam a origem da leitura.
+   As medianas usam as entregas aprovadas e, para tokens, apenas as que têm
+   medição em todas as etapas. Não equivalem ao preço cobrado.
+8. O histórico compara a aprovação de primeira por tipo de tarefa, projeto,
+   primeiro executor que concluiu a etapa, modelo solicitado e esforço.
+   A partir de 3 tarefas testadas, menos de 2/3 de aprovação inicial reduz a
+   preferência e 85% ou mais dá uma preferência leve. Esses valores são
+   heurísticas. Outros fatores também afetam o resultado. Limpar histórico
+   remove a influência das tarefas encerradas apenas neste projeto.
+
+LIMITES DA MEDIÇÃO
+
+O Órbita procura os contadores da sessão específica no perfil local.
+Codex usa o identificador na linha de status e o total acumulado no JSONL.
+Claude Code recebe um novo identificador e usa os dados por resposta.
+AGY recebe um comando de status temporário do próprio Órbita que identifica
+a sessão na memória. A leitura usa os passos completos no registro local.
+A linha de status de Codex e AGY pode mudar nesse terminal. Para manter
+a sua, desmarque a medição ao abrir uma nova etapa.
+
+A entrada inclui leituras de cache. Não some o cache de novo. Esses totais
+não são uma fatura. Trabalhe em uma tarefa por sessão. Ao vincular novamente,
+o app tenta descontar o trecho anterior. Trabalho paralelo fora da sessão,
+subagentes, mudanças por /resume, compactações e /clear podem gerar lacunas.
+O registro considera o momento da consulta. Se continuar trabalhando,
+atualize antes de concluir. O relatório não inclui o texto das conversas.
+
+Sessões fora do mapa, reabertura após sair, formatos incompatíveis,
+perfis alternativos, arquivos comprimidos ou maiores que 128 MiB, linhas
+maiores que 8 MiB, caminhos especiais e terminais muito estreitos podem
+impedir a medição. Se a sessão terminar, registre o resultado ou escolha
+Marcar interrupção em Recuperar etapa. Encerrar sem aprovar não consulta o consumo.
+
+TRAÇAR UM CAMINHO CURTO ENTRE AS IAs
+
+• Para uma tarefa pequena, basta abrir uma IA. O mapa é opcional.
+• Abra Equipe. O projeto mantém a configuração anterior até você trocar.
+  Direta usa só o Sol para uma correção pequena. Equilibrada usa Opus para
+  planejar e revisar, com Helium na execução. Independente separa o plano,
+  a implementação e a revisão entre Astra, Sonnet e Neon. São sugestões
+  para experimentar. A economia depende da tarefa e do retrabalho.
+• Sugerir equipe põe a sugestão ao lado do perfil atual. O perfil atual fica
+  até você clicar em Usar a sugestão. Ver por quê mostra quanto cada
+  combinação acertou de primeira, o tempo, os tokens e o motivo de cada opção
+  que ficou de fora. Com menos de três tarefas testadas de um dos lados, é
+  só uma hipótese, e a tela diz isso. O que não foi medido aparece assim,
+  nunca como zero.
+• Clique no cartão de cada papel para escolher IA, modelo e esforço.
+  Em Etapas, inclua o conselheiro ou retire etapas opcionais. Clique em
+  Aplicar equipe. Salvar como favorita permite usar a mesma combinação em
+  outros projetos. Nenhum outro projeto muda ao salvar a favorita.
+• A escolha é um pedido feito ao abrir uma nova sessão do mapa. O catálogo
+  é fixo nesta versão e a conta pode restringir as opções. Confira o modelo
+  na CLI. Você pode deixar em Padrão da CLI. Sessões abertas não mudam.
+  Para trabalhar com arquivos em edição, use Abrir etapa e marque Permitir
+  edição na nova sessão. Só orquestrador e executor têm essa opção no mapa.
+• Use Cotas para atualizar o saldo antes de decidir. O mapa mostra leituras
+  de até 15 minutos quando identifica a família. Confirme a conta na CLI.
+  O Órbita não troca o provedor nem reduz o esforço por conta própria.
+• Ao iniciar pelo mapa, confira o rascunho do papel e inclua sua tarefa.
+  Avançar etapa registra sua decisão. O mapa não dispara processos em
+  sequência, analisa respostas, confirma testes ou executa comandos Git.
+  Pedir ajuste volta ao executor. Testei e aprovo conclui o mapa local.
+• Passar, no topo do terminal, prepara o repasse. Selecione só o resultado
+  necessário antes de clicar ou use Cartão guiado.
+  Ao partir de um papel do mapa, confira o destino sugerido, o modelo
+  e se está voltando a uma sessão com contexto. Para pedir à IA atual
+  uma síntese curta, clique em Pedir resumo, confira, insira
+  e envie na CLI. Isso usa a cota dela. Depois, selecione a síntese e use
+  Passar novamente. Quem escolhe o conteúdo e o destino é você.
+• O destino pode ser uma sessão aberta ou uma nova sessão em revisão na
+  mesma pasta. Confira o provedor e se o campo do terminal está vazio e
+  pronto para receber mensagens, sem pedido de login ou confirmação.
+  Em Conferir, marque a caixa e clique em Inserir sem Enter. O Órbita
+  insere uma linha sem apertar Enter. Você decide quando enviar na CLI.
+  A CLI controla o tratamento do texto digitado. O rascunho fica na memória.
+• O limite do repasse é 1.800 caracteres. Um filtro tenta ocultar alguns
+  formatos de chave, e-mail, caminho de usuário e senha. Confira manualmente.
+  Não inclua dados pessoais ou sigilosos. A IA de destino pode acessar outros
+  arquivos da pasta independentemente do resumo. Para trabalhos confidenciais
+  use uma pasta separada com dados fictícios ou já anonimizados.
+• Com dois terminais abertos, clique em Paralelo ou use Alt + G. Escolha
+  até seis sessões, inclusive de projetos distintos. A última saída pode
+  ser uma simples atualização de tela. Ela não comprova progresso. Alt + F
+  foca o terminal selecionado. Sair da grade mantém os processos abertos.
+  Dê dois cliques no título de um terminal para nomear a tarefa.
+
+COTAS DE USO
+
+Clique em Cotas no rodapé e depois em Consultar todas. Para consultar
+uma conta só, use o botão ao lado dela. As CLIs consultam os provedores.
+O Órbita não envia tarefas, históricos nem arquivos do projeto nessa etapa.
+Os percentuais mostram o que resta na janela e na semana, quando disponível.
+O horário ao lado da conta indica quando a leitura foi feita. A consulta é
+manual e os saldos ficam em memória. Atualize se tiver mudado de conta.
+
+• Codex usa o comando de limites da conta no servidor local da CLI, por
+  entrada e saída padrão. Confira /status na CLI se não aparecerem limites.
+• Claude Code abre /usage em um terminal separado. Na primeira consulta,
+  clique em Ver pedido do Claude e confira se o caminho termina em
+  AppData\Local\OrbitaDesktop\Cotas-Claude. A pasta deve estar vazia.
+  Se o cursor estiver em No, exit, clique em Selecionar Yes no Claude.
+  Confira se o marcador mudou para Yes, I trust this folder. Clique em
+  Confirmar confiança nesta pasta somente se reconhecer o caminho e quiser
+  confiar nessa pasta. O Claude pode lembrar sua decisão. Não guarde
+  arquivos nessa pasta. Nenhum projeto precisa ser liberado para consultar.
+  Se preferir, cancele a consulta. Abra /usage na sua sessão Claude do
+  Órbita e deixe o resultado visível. Volte a Cotas e clique em
+  Ler /usage já aberto no terminal ativo. Essa opção interpreta só a tela
+  do terminal ativo e não digita nada. Confira o resultado na CLI.
+• Antigravity usa agy usage --json. Claude e GPT dentro do AGY têm
+  saldo separado das contas diretas do Claude Code e do Codex.
+
+Uma conta sem dados não impede a leitura das outras. O plano, o idioma e
+a versão da CLI podem afetar a disponibilidade dos números. A tela não
+compra créditos, aplica limites ou mede o custo de cada conversa.
+
+ORGANIZAR AS CONVERSAS
+
+Já importou e arquivou conversas no Claude? Abra Conversas do Claude e
+clique na seta circular ao lado de CLAUDE CODE, ou nos três pontos e em
+Atualizar do Claude. Só atualiza atalhos já vinculados pelo mesmo ID e
+pasta. Títulos locais, grupos e ordem manual continuam iguais. Arquivadas
+ficam ocultas, exceto se abertas no Órbita. Filhas ativas continuam visíveis.
+Use Mostrar arquivadas para conferir. Se não encontrar o registro local,
+o Órbita preserva o atalho. Para descobrir novas conversas, use Importar
+ou atualizar por pasta. As pastas na área Projetos são independentes.
+
+1. Abra Conversas do Claude. Use + junto de CLAUDE CODE para criar um grupo.
+2. Nos três pontos do grupo, clique em Trazer conversas para cá. Filtre e
+   marque várias de uma vez. Mover uma conversa leva seus subchats junto.
+3. Arraste para o centro de um grupo ou conversa para colocar dentro.
+   Solte na borda superior ou inferior para ordenar entre itens com a mesma
+   fixação. Arraste até o título CLAUDE CODE para voltar à raiz.
+4. Clique com o botão direito ou nos três pontos de um item para renomear,
+   fixar no topo daquele nível, criar um subgrupo ou escolher o destino.
+   Desfazer grupo mantém os itens. Ctrl + K busca também o título original.
+5. Os três pontos junto de CLAUDE CODE permitem recolher ou expandir tudo.
+   Reimportar preserva a organização local. O Órbita não move as pastas
+   de trabalho nem renomeia conversas no aplicativo Claude.
+6. Em uma conversa principal ou grupo, use os três pontos e Ordenar este
+   ramo de A a Z. Work 2 vem antes de Work 10. Cada nível mantém seus
+   fixados no topo. Voltar à ordem manual neste ramo recupera a posição.
+   Para ordenar tudo, use os três pontos junto de CLAUDE CODE.
+
+Em Projetos, os três pontos de uma sessão aberta permitem renomear e fixar
+o terminal dentro do projeto. Essa fixação vale enquanto a sessão existir.
+No menu do projeto, Ordenar sessões de A a Z vale para esse projeto.
+
+VOLTAR ÀS CONVERSAS DO CODEX
+
+Abra o projeto e escolha Revisão. Se já houver um terminal, clique antes
+em Nova sessão. Retomar no Codex abre o seletor da CLI na pasta atual.
+Escolha a conversa no terminal. Confira a pasta, a conta e as permissões
+antes de continuar. O Órbita não copia transcrições nem restaura a grade.
+
+VOLTAR ÀS CONVERSAS DO CLAUDE CODE
+
+1. Clique em Importar do Claude e selecione a pasta que reúne os projetos.
+   Também é possível usar o menu de um projeto para limitar a busca.
+2. Confira a prévia. As arquivadas ficam ocultas. Marcar visíveis considera
+   o filtro atual. Filtrar novamente mantém as outras seleções. Para trazer
+   uma árvore inteira, limpe o filtro e marque as conversas desejadas.
+3. Em Importar, apenas os atalhos selecionados serão salvos. Pastas novas
+   entram como projetos. Nomes e grupos já cadastrados são preservados.
+   Se a conversa principal não for importada, as filhas aparecem na raiz.
+4. Abra uma conversa e confirme a pasta. Para evitar escritas concorrentes
+   no mesmo histórico, feche a sessão no outro aplicativo antes de retomar
+   a original ou continue em uma cópia com um novo identificador do Claude.
+5. Use Conversas do Claude e o menu de três pontos para atualizar ou remover
+   os atalhos. Ctrl + K pesquisa também os títulos vinculados. Recentes do
+   projeto mostra os últimos itens da importação, sem sincronização contínua.
+
+A leitura procura registros locais da aba Code do Claude Desktop no Windows.
+Apenas títulos, vínculos, pastas, datas, identificadores e a indicação de
+arquivamento são aproveitados. O painel não abre o conteúdo do JSONL ao
+indexar. O próprio Claude acessa o histórico ao retomar. O formato do Desktop
+pode mudar. Perfis personalizados, conversas web e somente na nuvem, caminhos
+longos codificados de outra forma, arquivos ausentes ou pastas indisponíveis
+podem impedir a retomada. Use /resume na própria CLI se necessário.
+Uma sessão retomada pode não reproduzir as ferramentas, o contexto completo
+ou o estado visual do Desktop. AGY e Codex não recebem o histórico do Claude.
+
+PAINEL AO LADO DA CONVERSA
+
+Abra Painel e escolha HTML, Markdown ou TXT em UTF-8, local, até 5 MB.
+O botão + adiciona abas. Use a seta circular para reler o arquivo. Arraste
+a divisória, amplie ou clique em Painel para ocultar. Até cinco documentos
+por projeto ficam disponíveis enquanto o app estiver aberto. O painel é
+ocultado durante a grade entre projetos. As abas não são salvas no cadastro.
+O leitor simplifica Markdown e mostra HTML em quadro isolado, sem executar
+scripts ou carregar serviços externos. Abas CSS, tabelas e seções expansíveis
+são suportadas. Dashboards que exigem JavaScript, links, APIs ou outros
+arquivos podem ficar incompletos. Um painel do Claude Desktop precisa ser
+exportado ou gerado em arquivo local. Para preparar um painel compatível,
+peça um arquivo HTML único com estilos embutidos e abas em CSS, sem scripts.
+
+
+INÍCIO
+
+1. Se recebeu o ZIP, extraia a pasta inteira. Mantenha Orbita.exe junto de
+   WebView2Loader.dll. Abra Orbita.exe com sua conta normal do Windows.
+2. Clique em Abrir primeiro projeto e selecione uma pasta local confiável.
+3. Escolha Codex, Claude Code ou Antigravity. Um terminal da própria CLI
+   abre nessa pasta. A bolinha verde indica que o executável foi localizado.
+   A autenticação e a disponibilidade do serviço dependem da CLI.
+4. Use Nova sessão para abrir uma segunda IA. Alt + F alterna entre
+   terminais lado a lado e uma única sessão em destaque.
+5. Em Projetos, clique em outra pasta. Os terminais anteriores continuam
+   ativos. O menu de três pontos permite fixar, renomear no painel, abrir
+   no Explorador ou retirar a pasta da lista. Os arquivos permanecem no disco.
+
+ORGANIZAR UMA PASTA PRINCIPAL E SEUS PROJETOS
+
+1. Use Importar subprojetos e escolha a pasta principal, por exemplo Personal.
+   O painel examina apenas o primeiro nível de diretórios e omite pastas
+   ocultas, técnicas conhecidas e links. Nenhuma IA é iniciada nessa etapa.
+2. Marque os projetos desejados. Pastas já cadastradas vêm marcadas.
+   Os mesmos projetos serão reutilizados, sem cópias dos arquivos. Se você
+   desmarcar um projeto já existente, ele fica onde estava no painel.
+3. A pasta principal pode aparecer como Master. Se já tinha um apelido,
+   ele é preservado. O grupo é só um organizador. Abrir uma sessão em
+   Master, por outro lado, inicia uma CLI na pasta de todos os projetos.
+4. Confirme em Importar. Grupos com o mesmo nome no mesmo nível são
+   reaproveitados durante a importação. Você também pode criar um grupo
+   vazio com + ao lado de Projetos, depois criar subgrupos pelo menu ⋯.
+5. Arraste projetos ou grupos até outro grupo, ou use ⋯ para movê-los.
+   Desfazer grupo devolve seus itens ao nível acima. Nada disso altera
+   pastas no disco. Há até seis níveis. Arraste a borda da barra para
+   ajustar sua largura. Dois cliques na borda restauram a largura padrão.
+6. Use ⋯ na linha de uma sessão para nomear ou focar o terminal. O nome
+   temporário desaparece quando você fecha o terminal. Recolher um grupo
+   mantém todas as sessões em execução.
+
+ATALHOS
+
+Ctrl + O         Adicionar uma pasta
+Ctrl + K         Filtrar grupos, projetos, caminhos e sessões
+Ctrl + B         Mostrar ou recolher a barra lateral
+Alt + G          Grade de sessões entre projetos
+Ctrl + T         Abrir o seletor de sessões
+Alt + 1 / 2 / 3  Escolher Codex, Claude ou Antigravity no seletor
+Alt + F          Focar um terminal ou dividir a tela
+Ctrl + Shift + C Copiar seleção ou texto visível para a área de transferência
+Ctrl + V         Colar no terminal
+Ctrl + / Ctrl −  Ajustar o tamanho da letra
+
+COMO TRABALHAR COM MAIS DE UMA IA
+
+Para uma tarefa de código, escolha Edição e uma IA. Abra outra em Revisão
+para fazer uma segunda leitura. Cada sessão tem contexto próprio. Se quiser
+compartilhar uma informação, selecione apenas o trecho necessário.
+
+• Revisão é o padrão. Codex recebe -s read-only -a on-request. Claude recebe
+  --permission-mode plan. Antigravity recebe --mode plan.
+• Edição usa -s workspace-write -a on-request no Codex, --permission-mode
+  default no Claude e as opções normais da sua instalação do AGY.
+• O painel recusa uma segunda abertura em Edição para a mesma pasta e para
+  pastas acima ou abaixo dela, enquanto durar a outra sessão de edição.
+  Trocar o modo do Claude com Shift + Tab não muda o que o Órbita mostra.
+  Esse controle cobre apenas o modo de abertura dentro do Órbita. Ele não
+  acompanha mudanças de permissão na CLI ou programas externos.
+• Até quatro painéis por projeto e doze processos simultâneos no app.
+  Ao fechar o app, os processos iniciados pelo painel são encerrados.
+  Os atalhos de conversa permanecem. A retomada é manual.
+• Antes de fechar, termine a tarefa na CLI. Encerrar interrompe processos
+  e não desfaz alterações já efetuadas.
+
+PRIVACIDADE E TREINAMENTO
+
+Abra Privacidade no rodapé ou no escudo do cabeçalho antes de iniciar uma
+sessão. Os interruptores de Codex e Claude Code mostram se o bloqueio está
+ligado ou desligado. Desligado mantém a configuração da CLI. Clique para solicitar
+o bloqueio de telemetria em novas sessões daquela CLI iniciadas no painel.
+Uma sessão já aberta precisa ser encerrada e iniciada novamente.
+
+• Codex recebe analytics.enabled=false e opções para desativar exportação
+  de métricas, logs e rastreamento pelo OpenTelemetry.
+• Claude Code recebe DISABLE_TELEMETRY=1, DISABLE_ERROR_REPORTING=1 e
+  CLAUDE_CODE_ENABLE_TELEMETRY=0 no ambiente da sessão. Isso pode afetar
+  recursos como o controle remoto.
+• Antigravity salva a preferência na conta. Confira Enable Telemetry em
+  /config e mantenha em Off se não quiser compartilhar interações.
+
+A verificação local lê as opções de telemetria nos arquivos globais
+config.toml do Codex e settings.json do Claude e variáveis relevantes.
+Use a seta circular para conferir novamente. Sem definição local significa
+que não há opção explícita detectada. Não é uma confirmação de desativação.
+O painel não altera esses arquivos. Políticas organizacionais, perfis e
+regras de projeto podem mudar o comportamento. Não há inspeção de tráfego.
+
+Bloquear métricas não desativa o uso de conversas para treinar modelos.
+Na seção de treinamento, clique para abrir os controles do ChatGPT e do
+Claude ou o guia do AGY no navegador. Confira a conta usada em cada CLI.
+No ChatGPT pessoal, desative Melhorar o modelo para todos. No Claude pessoal,
+desative o uso de conversas para melhoria dos modelos. O Órbita não consulta
+nem altera o estado dessas opções nas contas.
+
+https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt
+https://developers.openai.com/codex/config-reference/
+https://code.claude.com/docs/en/data-usage
+https://antigravity.google/docs/settings/?tab=cli
+
+PROTEÇÃO DOS PROJETOS
+
+Use uma pasta de teste sem segredos na primeira vez. Evite uma pasta geral
+que reúna trabalhos de vários clientes. O seletor rejeita raízes, pastas
+de sistema, alguns diretórios de credenciais, links e volumes não fixos.
+Algumas pastas sincronizadas também podem ser recusadas.
+
+O painel não examina o conteúdo do projeto para remover segredos. Não existe
+uma prévia obrigatória antes de enviar mensagens. O modo de planejamento
+não isola a IA do sistema de arquivos ou da rede. Cada CLI pode usar seu
+login, ler arquivos e instruções, chamar ferramentas, manter históricos e
+enviar dados ao seu provedor. Confira as permissões dentro de cada CLI.
+
+O app usa DPAPI da conta do Windows para proteger a lista de projetos,
+os vínculos do Claude, os grupos, o mapa e as preferências em
+projetos-v10.dat, na pasta da edição em uso.
+Programas que rodam na sua conta também podem acessar esses dados.
+Os arquivos de projeto não são criptografados pelo Órbita. O WebView2 usa
+um diretório de runtime próprio. As últimas 5.000 linhas de rolagem de cada
+terminal ficam em memória enquanto ele está aberto. O painel não grava
+transcrições em disco, envia telemetria própria ou sincroniza
+projetos. As políticas das CLIs e do Windows são independentes.
+
+REQUISITOS E DISTRIBUIÇÃO
+
+Use Windows x64 com WebView2. O piloto prolongado com contas reais está pendente.
+Não precisa instalar Rust ou Node para abrir o Órbita. As CLIs podem ter
+requisitos próprios. Use Configurações para conferir os caminhos detectados.
+O painel procura instalações conhecidas do npm, WinGet e .local\bin.
+Esta candidata é para avaliação local. O executável não tem assinatura
+de editor. Este é um aplicativo independente, sem vínculo com os provedores.

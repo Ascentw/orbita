@@ -1,0 +1,25 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Painel de entregas</title>
+<style>
+body{font:14px/1.55 'Segoe UI',sans-serif;color:#e8ecf1;background:#101318;padding:22px;margin:auto;max-width:860px}
+small{font-size:11px;color:#96a4b8}h1{font-size:24px;letter-spacing:-.7px;margin:6px 0 0}p{color:#a2b0c2;font-size:13px;margin-top:4px}
+.intro{color:#83e0c0;font-weight:600;letter-spacing:1.4px}
+input,section{display:none}nav{display:flex;gap:22px;border-bottom:1px solid #303845;margin-top:16px}
+label{color:#a0aabd;cursor:pointer;padding:8px 0;font-size:13px}
+#one:checked~nav [for=one],#two:checked~nav [for=two],#three:checked~nav [for=three]{color:#85e5c4;border-bottom:2px solid}
+#one:checked~.one,#two:checked~.two,#three:checked~.three{display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(108px,1fr));gap:9px}
+article{background:#1a2029;border:1px solid #2f3744;border-radius:10px;margin-top:15px;padding:14px}
+strong{display:block;font-size:27px;letter-spacing:-1px;font-weight:550}
+h2{font-size:15px;margin:0 0 12px}.bar{height:7px;background:#323c4b;margin:6px 0 16px;border-radius:4px}
+.bar div{height:100%;background:#73d6b5;border-radius:4px}b{float:right;font-weight:500;color:#cad5e5}
+details{padding:10px 0;border-top:1px solid #303845}summary{cursor:pointer}table{width:100%;border-collapse:collapse}th,td{padding:7px 4px;text-align:left;border-bottom:1px solid #303845}
+</style></head><body>
+<small class="intro">DEMONSTRAÇÃO · DADOS FICTÍCIOS</small><h1>Entregas da semana</h1><p>Três frentes de trabalho · Atualização local</p>
+<input type="radio" name="t" id="one" checked><input type="radio" name="t" id="two"><input type="radio" name="t" id="three">
+<nav><label for="one">Resumo</label><label for="two">Tarefas</label><label for="three">Próximos passos</label></nav>
+<section class="one"><div class="grid"><article><small>Concluídas</small><strong>12</strong></article><article><small>Em revisão</small><strong>3</strong></article><article><small>Na fila</small><strong>5</strong></article></div>
+<article><h2>Progresso por frente</h2>Aplicativo <b>6 de 8</b><div class="bar"><div style="width:75%"></div></div>Testes <b>4 de 6</b><div class="bar"><div style="width:66.7%;background:#89b1f4"></div></div>Documentação <b>2 de 6</b><div class="bar"><div style="width:33.3%;background:#f1b575"></div></div></article>
+<article><h2>O que precisa de atenção</h2><details open><summary>Conferir a primeira entrega</summary><p>Abra a aba Tarefas para consultar os responsáveis e as etapas.</p></details><details><summary>Validar os testes do aplicativo</summary><p>Compare o resultado com os critérios definidos pela equipe.</p></details></article></section>
+<section class="two"><article><h2>Tarefas em revisão</h2><table><tr><th>Frente</th><th>Entrega</th><th>Responsável</th></tr><tr><td>Aplicativo</td><td>Busca</td><td>Ana</td></tr><tr><td>Testes</td><td>Filtros</td><td>Alex</td></tr><tr><td>Documentação</td><td>Guia</td><td>Vivi</td></tr></table></article></section>
+<section class="three"><article><h2>Próximos passos</h2><ol><li>Revisar a busca.</li><li>Testar a combinação de filtros.</li><li>Publicar o guia após a aprovação.</li></ol></article></section>
+</body></html>

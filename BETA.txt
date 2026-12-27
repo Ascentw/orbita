@@ -1,0 +1,48 @@
+ÓRBITA BETA  •  1.0.2  •  Avaliação local no Windows x64
+
+PRIMEIRO TESTE SEM CONTA
+
+1. Abra OrbitaBeta.exe e confira o título Órbita Beta.
+2. Adicione a pasta Exemplos deste pacote. Em Painel, abra Painel.html.
+   Ela tem memória própria, separada do projeto que guarda o pacote.
+3. Se quiser alternar entre as edições, mantenha os pacotes separados.
+
+O QUE MUDA ENTRE AS EDIÇÕES
+
+A Beta começa com cadastro vazio em %USERPROFILE%\AppData\Local\OrbitaBeta.
+A edição diária usa OrbitaDesktop no mesmo diretório. Cada uma mantém
+seus próprios projetos cadastrados, permissões, preferências e tarefas.
+As duas podem acessar os mesmos arquivos de trabalho, CLIs, históricos e
+contas. Mensagens reais podem consumir cota. Prefira projetos fictícios.
+
+Com o Órbita diário aberto, use a Beta em Revisão. Para iniciar uma sessão
+em Edição na Beta, feche o diário, mesmo que os projetos sejam diferentes.
+Aguarde o encerramento de todas as sessões de Edição da Beta para voltar
+a abrir o diário. Essa trava vale na mesma sessão do Windows. Programas
+externos e permissões alteradas dentro de uma CLI ficam fora da trava.
+
+SE DECIDIR TESTAR COM UMA CLI
+
+• Retomar usa o número salvo da conversa. Se o Codex não tiver informado
+  o número, Histórico permite escolher uma conversa em revisão.
+• Em Passar, revise o texto e o destino antes de inserir. Uma tecla pode
+  confirmar algo no terminal mesmo sem Enter.
+• Em Pendências, Ir leva ao chamado enquanto a linha estiver disponível.
+• Em Cotas, consulte o saldo. Com a Beta aberta, o horário informado pela
+  CLI pode gerar um lembrete. Confira o saldo antes de retomar o trabalho.
+  O horário por si só não confirma que a cota voltou.
+• Avisos do Windows começam desligados. Ative em Configurações se quiser.
+  Quem vê a tela pode ver a IA e o evento. O aviso omite projeto e conversa.
+  O Windows pode ocultá-lo, inclusive no modo Não incomodar. A barra de
+  tarefas pode sinalizar mesmo com a opção desligada.
+
+RELATÓRIO
+
+Se algo mudou depois do teste, o relatório mostra até cinco arquivos
+recentes. Compara metadados, sem guardar esses nomes ou ler o conteúdo.
+Exclusões e arquivos com datas antigas podem ficar fora da lista. Avaliar
+o uso de uma entrega é opcional e mantém o veredito do teste.
+
+Codex, Claude Code e Antigravity retomaram uma conversa curta cada, com conta
+real, em versões anteriores a esta. O uso prolongado e a apresentação dos
+avisos em diferentes configurações do Windows continuam pendentes. Veja LEIA-ME.txt.

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Órbita</title>
+    <link rel="stylesheet" href="xterm.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="xterm.js"></script>
+    <script defer src="addon-fit.js"></script>
+    <script defer src="icons.js"></script>
+    <script defer src="library.js"></script>
+    <script defer src="team.js"></script>
+    <script defer src="strategy.js"></script>
+    <script defer src="assist.js"></script>
+    <script defer src="usage.js"></script>
+    <script defer src="colab.js"></script>
+    <script defer src="reports.js"></script>
+    <script defer src="policy.js"></script>
+    <script defer src="attention.js"></script>
+    <script defer src="exchanges.js"></script>
+    <script defer src="tasks.js"></script>
+    <script defer src="evidence.js"></script>
+    <script defer src="card.js"></script>
+    <script defer src="next.js"></script>
+    <script defer src="changes.js"></script>
+    <script defer src="copies.js"></script>
+    <script defer src="home.js"></script>
+    <script defer src="pass.js"></script>
+    <script defer src="backup.js"></script>
+    <script defer src="orders.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <aside>
+      <div class="brand">
+        <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
+          <g transform="rotate(-32 18 18)" stroke="#75e9c7" stroke-width="2.6">
+            <circle cx="18" cy="18" r="11.7" />
+            <ellipse cx="18" cy="18" rx="18" ry="5.5" stroke-width="1.9" />
+          </g>
+          <circle
+            cx="29.3"
+            cy="8.4"
+            r="3.5"
+            fill="#b8ffdc"
+            stroke="#131619"
+            stroke-width="1.4"
+          /></svg
+        >Órbita<small id="edition" hidden>Beta</small>
+        <button
+          class="tool end"
+          data-action="collapse"
+          title="Recolher barra lateral · Ctrl+B"
+          data-icon="PanelLeft"
+        ></button>
+      </div>
+      <button
+        hidden
+        id="go-home"
+        data-action="go-home"
+        title="Todas as tarefas, de todos os projetos · Alt+H"
+      >
+        <i data-icon="CircleDot"></i>Onde parei
+      </button>
+      <button class="add" data-action="add">
+        <i data-icon="FolderPlus"></i>Adicionar projeto<kbd>Ctrl O</kbd>
+      </button>
+      <button
+        class="import"
+        data-action="scan"
+        title="Escolher uma pasta e organizar seus subprojetos"
+      >
+        <i data-icon="Folders"></i>Importar subprojetos
+      </button>
+      <button class="import" id="library" data-action="library">Importar do Claude</button>
+      <div class="section project-head">
+        <span id="nav-title">Projetos</span>
+        <button
+          hidden
+          class="tool end"
+          id="sync-chats"
+          data-action="sync-chats"
+          data-icon="RotateCw"
+          title="Atualizar do Claude"
+        ></button>
+        <button
+          hidden
+          class="tool"
+          id="manage-chats"
+          data-action="manage-chats"
+          title="Importar, atualizar ou retirar conversas"
+          data-icon="Ellipsis"
+        ></button>
+        <button
+          hidden
+          id="new-chat-group"
+          class="tool"
+          data-icon="Plus"
+          title="Criar grupo de conversas"
+          data-action="chat-group"
+        ></button>
+        <button
+          class="tool end"
+          data-action="group-new"
+          title="Criar grupo"
+          aria-label="Criar grupo"
+          data-icon="Plus"
+        ></button>
+        <button
+          class="tool"
+          data-action="search"
+          title="Buscar projeto · Ctrl+K"
+          data-icon="Search"
+        ></button>
+      </div>
+      <div id="finder" hidden>
+        <input
+          type="search"
+          placeholder="Buscar grupos, projetos e sessões"
+          aria-label="Buscar grupos, projetos e sessões"
+        />
+      </div>
+      <nav aria-label="Grupos, projetos e sessões"></nav>
+      <div class="agents">
+        <div class="section">Agentes</div>
+        <div id="connect"></div>
+      </div>
+      <button class="prefs" data-action="settings">
+        <i data-icon="Settings2"></i>Configurações
+      </button>
+      <div
+        id="resize"
+        role="separator"
+        tabindex="0"
+        aria-label="Largura da barra lateral"
+        aria-orientation="vertical"
+        aria-valuemin="220"
+        aria-valuemax="480"
+        title="Arraste para ajustar • clique duas vezes para restaurar"
+      ></div>
+    </aside>
+    <main>
+      <header></header>
+      <section id="orders" aria-label="Rodada com mandante" hidden></section>
+      <div id="space">
+        <div id="desk">
+          <section id="intro"></section>
+          <div id="tabs" hidden></div>
+          <div id="panels" hidden></div>
+        </div>
+        <div id="reader" hidden>
+          <div
+            id="divider"
+            role="separator"
+            aria-orientation="vertical"
+            aria-label="Ajustar largura do painel"
+            tabindex="0"
+          ></div>
+          <div id="docs" class="flex"></div>
+          <div id="pages"></div>
+          <div id="safe-note"></div>
+        </div>
+      </div>
+      <footer></footer>
+    </main>
+    <dialog tabindex="-1"></dialog>
+    <div id="notice" role="status" hidden></div>
+  </body>
+</html>

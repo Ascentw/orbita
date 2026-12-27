@@ -1,0 +1,252 @@
+{
+ "hoje: Claude fecha, outra tarefa abre com Claude": {
+  "deixou": "open",
+  "outra": "repasse: a marca",
+  "depois": "accepted",
+  "dona": "nada",
+  "gravou": true
+ },
+ "hoje: Codex fecha, outra tarefa abre com Codex": {
+  "deixou": "open",
+  "outra": "repasse: a marca",
+  "depois": "accepted",
+  "dona": "nada",
+  "gravou": true
+ },
+ "hoje: Claude fecha, outra tarefa abre com Codex": {
+  "deixou": "open",
+  "outra": "repasse: a marca",
+  "depois": "accepted",
+  "dona": "nada",
+  "gravou": true
+ },
+ "hoje: Codex fecha, outra tarefa abre com Claude": {
+  "deixou": "open",
+  "outra": "repasse: a marca",
+  "depois": "accepted",
+  "dona": "nada",
+  "gravou": true
+ },
+ "hoje: Claude fecha, outra tarefa abre com Antigravity": {
+  "deixou": "open",
+  "outra": "repasse: a marca",
+  "depois": "accepted",
+  "dona": "nada",
+  "gravou": true
+ },
+ "hoje: Codex fecha, outra tarefa abre com Antigravity": {
+  "deixou": "open",
+  "outra": "repasse: a marca",
+  "depois": "accepted",
+  "dona": "nada",
+  "gravou": true
+ },
+ "hoje: Claude aberta ou encerrada à força, outra tarefa abre com Claude": {
+  "outra": "recuperação: a marca",
+  "deixou": "nenhum"
+ },
+ "hoje: Claude aberta ou encerrada à força, outra tarefa abre com Codex": {
+  "outra": "recuperação: a marca",
+  "deixou": "nenhum"
+ },
+ "hoje: Claude aberta ou encerrada à força, outra tarefa abre com Antigravity": {
+  "outra": "recuperação: a marca",
+  "deixou": "nenhum"
+ },
+ "hoje: Antigravity termina a resposta, outra tarefa abre com Antigravity": {
+  "deixou": "open",
+  "outra": "nada",
+  "depois": "open",
+  "apos_11_min": "repasse: a marca",
+  "fim": "accepted",
+  "gravou": true
+ },
+ "hoje: Antigravity termina a resposta, outra tarefa abre com Claude": {
+  "deixou": "open",
+  "outra": "nada",
+  "depois": "open",
+  "apos_11_min": "repasse: a marca",
+  "fim": "accepted",
+  "gravou": true
+ },
+ "hoje: Antigravity encerrado à mão com finalize-session, outra tarefa abre com Claude": {
+  "outra": "repasse: a marca",
+  "depois": "accepted,expired"
+ },
+ "hoje: a mesma conversa fecha e reabre primeiro": {
+  "dona": "nada",
+  "depois": "open"
+ },
+ "hoje: cópia da conversa abre com a original fechada": {
+  "copia": "repasse: a marca",
+  "depois": "accepted",
+  "original": "nada"
+ },
+ "hoje: cópia da conversa abre com a original aberta": {
+  "copia": "recuperação: a marca",
+  "deixou": "nenhum"
+ },
+ "hoje: servidor reinicia entre fechar e abrir": {
+  "outra": "repasse: a marca",
+  "depois": "accepted"
+ },
+ "com a variável: Claude fecha, outra tarefa abre com Claude": {
+  "deixou": "nenhum",
+  "outra": "nada",
+  "depois": "nenhum",
+  "dona": "nada",
+  "gravou": true
+ },
+ "com a variável: Codex fecha, outra tarefa abre com Codex": {
+  "deixou": "nenhum",
+  "outra": "nada",
+  "depois": "nenhum",
+  "dona": "nada",
+  "gravou": true
+ },
+ "com a variável: Claude fecha, outra tarefa abre com Codex": {
+  "deixou": "nenhum",
+  "outra": "nada",
+  "depois": "nenhum",
+  "dona": "nada",
+  "gravou": true
+ },
+ "com a variável: Codex fecha, outra tarefa abre com Claude": {
+  "deixou": "nenhum",
+  "outra": "nada",
+  "depois": "nenhum",
+  "dona": "nada",
+  "gravou": true
+ },
+ "com a variável: Claude fecha, outra tarefa abre com Antigravity": {
+  "deixou": "nenhum",
+  "outra": "nada",
+  "depois": "nenhum",
+  "dona": "nada",
+  "gravou": true
+ },
+ "com a variável: Codex fecha, outra tarefa abre com Antigravity": {
+  "deixou": "nenhum",
+  "outra": "nada",
+  "depois": "nenhum",
+  "dona": "nada",
+  "gravou": true
+ },
+ "com a variável: Claude aberta ou encerrada à força, outra tarefa abre com Claude": {
+  "outra": "recuperação: a marca",
+  "deixou": "nenhum"
+ },
+ "com a variável: Claude aberta ou encerrada à força, outra tarefa abre com Codex": {
+  "outra": "recuperação: a marca",
+  "deixou": "nenhum"
+ },
+ "com a variável: Claude aberta ou encerrada à força, outra tarefa abre com Antigravity": {
+  "outra": "recuperação: a marca",
+  "deixou": "nenhum"
+ },
+ "com a variável: Antigravity termina a resposta, outra tarefa abre com Antigravity": {
+  "deixou": "nenhum",
+  "outra": "recuperação: a marca",
+  "depois": "nenhum",
+  "apos_11_min": "recuperação: a marca",
+  "fim": "nenhum",
+  "gravou": true
+ },
+ "com a variável: Antigravity termina a resposta, outra tarefa abre com Claude": {
+  "deixou": "nenhum",
+  "outra": "recuperação: a marca",
+  "depois": "nenhum",
+  "apos_11_min": "recuperação: a marca",
+  "fim": "nenhum",
+  "gravou": true
+ },
+ "com a variável: Antigravity encerrado à mão com finalize-session, outra tarefa abre com Claude": {
+  "outra": "repasse: a marca",
+  "depois": "accepted"
+ },
+ "com a variável: a mesma conversa fecha e reabre primeiro": {
+  "dona": "nada",
+  "depois": "nenhum"
+ },
+ "com a variável: cópia da conversa abre com a original fechada": {
+  "copia": "nada",
+  "depois": "nenhum",
+  "original": "nada"
+ },
+ "com a variável: cópia da conversa abre com a original aberta": {
+  "copia": "recuperação: a marca",
+  "deixou": "nenhum"
+ },
+ "com a variável: servidor reinicia entre fechar e abrir": {
+  "outra": "nada",
+  "depois": "nenhum"
+ },
+ "fecha com calma, com AI_MEMORY_AUTO_HANDOFF=off (Claude): a outra tarefa não recebe nada": {
+  "outra": "nada",
+  "deixou": "nenhum",
+  "fim_registrado": true
+ },
+ "fecha com calma, com AI_MEMORY_AUTO_HANDOFF=off (Codex): a outra tarefa não recebe nada": {
+  "outra": "nada",
+  "deixou": "nenhum",
+  "fim_registrado": true
+ },
+ "dois projetos com marcador próprio: o outro abre": {
+  "outro": "nada",
+  "depois": "open",
+  "com_a_primeira_aberta": "nada"
+ },
+ "dentro do perfil: subpasta sem marcador": {
+  "projeto": "o de cima",
+  "cima_para_baixo": "repasse: a marca",
+  "depois": "accepted",
+  "baixo_para_cima": "nada",
+  "depois_baixo": "open"
+ },
+ "dentro do perfil: subpasta com Git próprio": {
+  "projeto": "o de cima",
+  "cima_para_baixo": "repasse: a marca",
+  "depois": "accepted",
+  "baixo_para_cima": "nada",
+  "depois_baixo": "open"
+ },
+ "fora do perfil, como no D: subpasta sem marcador": {
+  "projeto": "app",
+  "cima_para_baixo": "nada",
+  "depois": "open",
+  "baixo_para_cima": "repasse: marca de outra",
+  "depois_baixo": "open"
+ },
+ "fora do perfil, como no D: subpasta com Git próprio": {
+  "projeto": "app",
+  "cima_para_baixo": "nada",
+  "depois": "open",
+  "baixo_para_cima": "repasse: marca de outra",
+  "depois_baixo": "open"
+ },
+ "fora do perfil, como no D: subpasta do mesmo Git": {
+  "projeto": "o de cima",
+  "cima_para_baixo": "repasse: a marca"
+ },
+ "sem marcador: outra pasta de mesmo nome abre": {
+  "projeto": "site",
+  "outra": "nada",
+  "depois": "open",
+  "mesma": "repasse: a marca",
+  "fim": "accepted"
+ },
+ "sem marcador: outra pasta de mesmo nome abre, com conversa aberta na primeira": {
+  "outra": "recuperação: a marca"
+ },
+ "repasse feito à mão, com a variável em quem abre": {
+  "outra": "repasse: a marca",
+  "depois": "accepted",
+  "terceira": "nada"
+ },
+ "marcador com as duas entregas desligadas": {
+  "fechada": "nada",
+  "depois": "open",
+  "aberta": "nada",
+  "gravou": true
+ }
+}

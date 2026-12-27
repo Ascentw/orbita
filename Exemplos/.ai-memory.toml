@@ -1,0 +1,3 @@
+# Memória própria dos exemplos, para um teste não entrar no projeto que guarda este pacote.
+workspace = "default"
+project = "orbita-exemplos"

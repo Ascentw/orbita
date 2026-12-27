@@ -1,0 +1,10 @@
+/target/
+/dist/
+/QAProfile/
+node_modules/
+*.dat
+*.log
+.env
+.env.*
+*.novo
+/tests/capturas/
